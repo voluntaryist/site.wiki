@@ -2,5 +2,5 @@ Welcome to the Voluntaryist site wiki! The purpose of this archive is to be able
 
 Things we want accomplished:
 
-1 Make the site mobile-friendly
-2 More here...
+* Make the site mobile-friendly
+* More here...
