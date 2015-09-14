@@ -1,1 +1,8 @@
 My understanding is that the workflow is that anyone can add an [issue](https://github.com/voluntaryist/site/issues) to the github project.  If you don't mind duplicating work, you can work on anything listed there in your own clone of the project and then let the project owners (that would be the [Voluntaryist Webmaster](https://disqus.com/by/davescotese/) right now, until I figure out how Github can be used to contact me) know when it's ready.  If you don't want to duplicate effort, then you can ask to be assigned an issue (so everyone will know that you're the goto guy for it).  Some issues are big or complicated, so anyone can try breaking such an issue up into smaller pieces and add simpler issues.
+
+## Deploy Changes for Review
+I just made this up: DCR.  I guess most sites call it "the beta version," but that is generally for an entire site.  This idea is for smaller changes.
+
+If you make a change that alters functionality or appearance in any way, or otherwise justifies a review by others (ie, fixing a typo doesn't count), make it so that we can deploy it but leave it invisible unless an extra item is added to the querystring.  I propose this QS variable: dcr=[you choose a mnemonic].  For example, Steve is adding a button to point to this Github project, so let's say he chooses ghbut as the mnemonic.  Once it's deployed (my job), anyone will be able to see the result by adding &dcr=ghbut or ?dcr=ghbut to any URL on the site.  This will make it easy for us to get approval from Carl.
+
+You can also accomplish the same goal by hosting your own version of whatever part of the site you're changing and then providing a link to it.
