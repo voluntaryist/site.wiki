@@ -7,5 +7,5 @@ Things we want accomplished:
     * Programmatically (more code in newlay.php), OR
     *  manually (I think there are about 345 html files to convert)
   * So that Bootstrap.js can be used to make the site mobile-friendly.
-* [A guide] to setting up your own private webserver and deploying the site on it.  [XAMPP by ApacheFriends](https://www.apachefriends.org/index.html) is a good system for this.
+* [[A guide]] to setting up your own private webserver and deploying the site on it.  [XAMPP by ApacheFriends](https://www.apachefriends.org/index.html) is a good system for this.
 * A little link on the homepage that invites interested developers to this project.
