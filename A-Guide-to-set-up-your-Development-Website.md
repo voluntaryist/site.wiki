@@ -1,4 +1,4 @@
-1. Get XAMPP by ApacheFriends
+1. Get (XAMPP by ApacheFriends)[https://www.apachefriends.org/index.html]
 1. Add the line `Include [choose-a-path-to]/voluntaryist.conf` to the httpd.conf file (usually under xampp/apache/conf)
 1. Save the code shown below in the location you `Include`d
 4. Run xampp-control (you may need to right-click and do "Run as Administrator" on Windows) to start Apache.
