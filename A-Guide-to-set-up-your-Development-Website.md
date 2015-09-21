@@ -16,3 +16,5 @@
     </Directory>
 </VirtualHost>
 ```
+1. Run xampp-control (you may need to right-click and do "Run as Administrator" on Windows) to start Apache.
+1. (TBD)Install wordpress and get the latest DB from Github.
