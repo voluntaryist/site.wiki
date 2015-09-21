@@ -1,6 +1,7 @@
 1. Get XAMPP by ApacheFriends
 1. Add the line `Include [choose-a-path-to]/voluntaryist.conf` to the httpd.conf file (usually under xampp/apache/conf)
-1. Save the following code in the location you `Include`d:``` XML
+1. Save the following code in the location you `Include`d:
+``` XML
 <VirtualHost test.voluntaryist.com>
     ServerName   test.voluntaryist.com
     ServerAlias  voluntaryist.com
@@ -15,5 +16,5 @@
     </Directory>
 </VirtualHost>
 ```
-1. Run xampp-control (you may need to right-click and do "Run as Administrator" on Windows) to start Apache.
+4. Run xampp-control (you may need to right-click and do "Run as Administrator" on Windows) to start Apache.
 1. (TBD)Install wordpress and get the latest DB from Github.
