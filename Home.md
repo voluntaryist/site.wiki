@@ -6,4 +6,3 @@ Things we want accomplished:
  * Moving all the content into WordPress.
  * Creating a WordPress theme to match the current site.
 * [[A guide]] to setting up your own private webserver and deploying the site on it.  [XAMPP by ApacheFriends](https://www.apachefriends.org/index.html) is a good system for this.
-* A little link on the homepage that invites interested developers to this project.
