@@ -2,10 +2,8 @@ Welcome to the Voluntaryist site wiki! The purpose of this Wiki is to enable any
 
 Things we want accomplished:
 
-* Make the site mobile-friendly by:
-  * Converting html pages that use tables to use divs instead, either
-    * Programmatically (more code in newlay.php), OR
-    *  manually (I think there are about 345 html files to convert)
-  * So that Bootstrap.js can be used to make the site mobile-friendly.
+* Make the site mobile-friendly using WordPress, which involves:
+ * Moving all the content into WordPress.
+ * Creating a WordPress theme to match the current site.
 * [[A guide]] to setting up your own private webserver and deploying the site on it.  [XAMPP by ApacheFriends](https://www.apachefriends.org/index.html) is a good system for this.
 * A little link on the homepage that invites interested developers to this project.
