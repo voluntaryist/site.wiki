@@ -5,4 +5,4 @@ Things we want accomplished:
 * Make the site mobile-friendly using WordPress, which involves:
  * Moving all the content into WordPress.
  * Creating a WordPress theme to match the current site.
-* [[A guide]] to setting up your own private webserver and deploying the site on it.  [XAMPP by ApacheFriends](https://www.apachefriends.org/index.html) is a good system for this.
+* [[A guide|A Guide to set up your Development Website]] to setting up your own private webserver and deploying the site on it.  [XAMPP by ApacheFriends](https://www.apachefriends.org/index.html) is a good system for this.
