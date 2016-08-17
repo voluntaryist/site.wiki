@@ -1,0 +1,3 @@
+This is my first attempt to provide useful definitions of the branches in this project:
+* master: This is the ultimate Github destination for all improvements to the site.  However, when a change is easy enough, I make the change to the website itself (not the "website branch") and periodically, I remember to update the "website" branch with those changes.  
+* website: This branch was created because @scbrown advised that the "git preferred way of updating the master branch is via pull requests" which requires those changes to already be made to some other branch.
